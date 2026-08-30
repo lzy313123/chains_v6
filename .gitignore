@@ -1,0 +1,23 @@
+# 模型权重和数据集（这些最大，千万不能传）
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.rar
+*.zip
+*.tar.gz
+saved_models/
+result_figures/
+logs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 临时备份文件
+*.bak
+
+# IDE配置
+.vscode/
+.idea/
